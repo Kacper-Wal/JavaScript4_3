@@ -11,7 +11,43 @@
 </head>
 <body>
 
-    <!-- TODO1 -->
+<main class="container">
+
+    <h1>Jokebook</h1>
+
+    <p class="description">
+        Wybierz kategorię i wylosuj żart programistyczny.
+    </p>
+
+    <button id="categoriesButton">
+        Pobierz kategorie
+    </button>
+
+    <div class="category-section">
+
+        <label for="categorySelect">Kategoria</label>
+
+        <select id="categorySelect" disabled>
+            <option value="">Najpierw pobierz kategorie</option>
+        </select>
+
+    </div>
+
+    <button id="jokeButton" disabled>
+        Losuj żart
+    </button>
+
+    <section class="joke-box" aria-live="polite">
+
+        <h2 id="jokeQuestion">Twój żart pojawi się tutaj</h2>
+
+        <p id="jokeResponse"></p>
+
+    </section>
+
+    <p id="message" role="status"></p>
+
+</main>
 
 </body>
 </html>
