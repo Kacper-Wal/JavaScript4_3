@@ -1,0 +1,26 @@
+{
+  "name": "javascript4_3",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "http-server public -a 127.0.0.1 -p 8080 -c-1",
+    "check": "node --check public/script.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kacper-Wal/JavaScript4_3.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Kacper-Wal/JavaScript4_3/issues"
+  },
+  "homepage": "https://github.com/Kacper-Wal/JavaScript4_3#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
